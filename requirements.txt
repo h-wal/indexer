@@ -1,0 +1,15 @@
+# =============================================================================
+# Python Dependencies for Pool Rebalance Analyzer
+# =============================================================================
+# Core async HTTP client for Solana JSON-RPC calls
+aiohttp>=3.9.0
+
+# WebSocket client for real-time log streaming (stream mode)
+websockets>=12.0
+
+# Solana uses base58 for addresses and instruction data in RPC responses
+base58>=2.1.0
+
+# (Optional) For production gRPC streaming via Yellowstone Geyser
+# grpcio>=1.60.0
+# protobuf>=4.25.0

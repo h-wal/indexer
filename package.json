@@ -1,0 +1,19 @@
+{
+  "name": "pool-rebalance-analyzer",
+  "version": "1.0.0",
+  "description": "Solana pool rebalance transaction analyzer — historical and stream modes",
+  "private": true,
+  "scripts": {
+    "geyser": "ts-node src/geyser_monitor.ts"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "@triton-one/yellowstone-grpc": "^1.1.0",
+    "bs58": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
